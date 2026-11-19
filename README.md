@@ -11,7 +11,8 @@ Le site est un projet [Astro](https://astro.build) + [Starlight](https://starlig
 ├── public/               # favicon, robots.txt
 ├── src/
 │   ├── assets/           # icône de l'application
-│   ├── content/docs/     # une page = un fichier .md ou .mdx
+│   ├── content/docs/     # une page = un fichier .md ou .mdx (FR à la racine)
+│   ├── content/docs/en/  # traduction anglaise, même arborescence
 │   ├── styles/custom.css # identité visuelle (accent, typographie)
 │   └── content.config.ts
 └── astro.config.mjs      # navigation, logo, i18n, sitemap
@@ -21,7 +22,9 @@ Chaque répertoire de `src/content/docs/` correspond à un chapitre de la barre 
 
 ## Langues
 
-Le site est mono-langue pour l'instant : le français est servi à la racine. Pour ajouter l'anglais ou l'espagnol, déclarer la locale dans `locales` (dans `astro.config.mjs`) puis créer le répertoire correspondant dans `src/content/docs/`. Starlight génère alors le sélecteur de langue.
+Le site est bilingue : le français est servi à la racine, l'anglais sous `/en/`. Chaque traduction reprend l'arborescence et les noms de fichiers du français dans `src/content/docs/en/`.
+
+Pour ajouter l'espagnol ou le russe, déclarer la locale dans `locales` (dans `astro.config.mjs`), puis créer le répertoire correspondant (`src/content/docs/es/`, `src/content/docs/ru/`). Starlight génère alors le sélecteur de langue. Les liens internes des pages traduites doivent porter le préfixe de la locale (`/en/analyse/`, etc.).
 
 ## Commandes
 

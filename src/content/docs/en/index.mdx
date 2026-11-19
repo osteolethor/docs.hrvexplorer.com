@@ -1,0 +1,62 @@
+---
+title: Documentation
+description: User guide for HRV Explorer — acquisition, heart rate variability analysis, interpretation and report export.
+template: splash
+hero:
+  title: HRV Explorer documentation
+  tagline: Record, analyze and interpret heart rate variability — locally, without the cloud.
+  image:
+    file: ../../../assets/app-icon-hero.webp
+    alt: HRV Explorer application icon
+  actions:
+    - text: Get started
+      link: /en/demarrage/
+      icon: right-arrow
+    - text: Visit hrvexplorer.com
+      link: https://hrvexplorer.com
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Browse the documentation
+
+<CardGrid>
+	<Card title="Acquisition" icon="heart">
+
+		Connect a Bluetooth LE chest strap, follow R-R intervals in real time and
+		check signal quality.
+
+		[Record a measurement →](/en/acquisition/)
+
+	</Card>
+	<Card title="Analysis" icon="list-format">
+
+		Select the window, filter artifacts and compute time-domain and frequency-domain
+		metrics on the N-N series.
+
+		[Analyze a series →](/en/analyse/)
+
+	</Card>
+	<Card title="Interpretation" icon="analytics">
+
+		Place results against demographic norms and document the confounding factors
+		of the assessment.
+
+		[Read the results →](/en/interpretation/)
+
+	</Card>
+	<Card title="PDF export" icon="document">
+
+		Generate a vector report ready to archive or attach to a file, without
+		permanently storing identification data.
+
+		[Export a report →](/en/export/)
+
+	</Card>
+</CardGrid>
+
+## A local tool, no subscription
+
+HRV Explorer runs entirely on your computer, on macOS as well as Windows. No measurement data passes through a third-party server and no telemetry is collected. Calculations follow published consensus statements, and the references used are documented in the [Methodology](/en/methodologie/) section.

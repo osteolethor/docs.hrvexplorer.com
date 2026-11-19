@@ -22,7 +22,7 @@ Chaque jauge présente une barre horizontale en trois zones :
 | Normale | Verte | Intervalle interquartile P25–P75 |
 | Supérieure | Teintée | Au-dessus de la cohorte |
 
-La zone normale couvre **exactement** l'intervalle interquartile de la cohorte : 50 % centraux de la population saine de même âge et de même sexe.
+La zone normale couvre **exactement** l'intervalle interquartile de la cohorte : 50 % centraux de la population de référence de même âge et de même sexe.
 
 Le curseur est une pastille positionnée proportionnellement à la valeur mesurée. Sa couleur suit le statut : verte dans la norme, rouge ou orange hors norme.
 
