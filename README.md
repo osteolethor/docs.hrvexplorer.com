@@ -1,49 +1,43 @@
-# Starlight Starter Kit: Basics
+# docs.hrvexplorer.com
 
-[![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
+Documentation clinique de **HRV Explorer**, publiée sur https://docs.hrvexplorer.com.
 
-```
-npm create astro@latest -- --template starlight
-```
+Le site est un projet [Astro](https://astro.build) + [Starlight](https://starlight.astro.build), sous-domaine du site vitrine [hrvexplorer.com](../hrvexplorer.com).
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
-
-## 🚀 Project Structure
-
-Inside of your Astro + Starlight project, you'll see the following folders and files:
+## Structure
 
 ```
 .
-├── public/
+├── public/               # favicon, robots.txt
 ├── src/
-│   ├── assets/
-│   ├── content/
-│   │   └── docs/
+│   ├── assets/           # icône de l'application
+│   ├── content/docs/     # une page = un fichier .md ou .mdx
+│   ├── styles/custom.css # identité visuelle (accent, typographie)
 │   └── content.config.ts
-├── astro.config.mjs
-├── package.json
-└── tsconfig.json
+└── astro.config.mjs      # navigation, logo, i18n, sitemap
 ```
 
-Starlight looks for `.md` or `.mdx` files in the `src/content/docs/` directory. Each file is exposed as a route based on its file name.
+Chaque répertoire de `src/content/docs/` correspond à un chapitre de la barre latérale : `demarrage`, `acquisition`, `import`, `analyse`, `interpretation`, `export`, `reference`, `methodologie`.
 
-Images can be added to `src/assets/` and embedded in Markdown with a relative link.
+## Langues
 
-Static assets, like favicons, can be placed in the `public/` directory.
+Le site est mono-langue pour l'instant : le français est servi à la racine. Pour ajouter l'anglais ou l'espagnol, déclarer la locale dans `locales` (dans `astro.config.mjs`) puis créer le répertoire correspondant dans `src/content/docs/`. Starlight génère alors le sélecteur de langue.
 
-## 🧞 Commands
+## Commandes
 
-All commands are run from the root of the project, from a terminal:
+| Commande               | Action                                    |
+| :--------------------- | :---------------------------------------- |
+| `npm install`          | Installe les dépendances                  |
+| `npm run dev`          | Serveur local sur `localhost:4321`        |
+| `npm run build`        | Build de production dans `./dist/`        |
+| `npm run preview`      | Prévisualise le build                     |
+| `npm run deploy`       | Déploie `dist/` (Infomaniak, via `astro-deploy`) |
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+## Déploiement
 
-## 👀 Want to learn more?
+Le déploiement FTP est décrit dans `.deploy.json` (fichier local, non versionné) :
 
-Check out [Starlight’s docs](https://starlight.astro.build/), read [the Astro documentation](https://docs.astro.build), or jump into the [Astro Discord server](https://astro.build/chat).
+- hôte : `sv6fab.ftp.infomaniak.com`
+- cible : `sites/docs.hrvexplorer.com/`
+
+Le domaine doit être configuré côté Infomaniak comme sous-domaine de `hrvexplorer.com` pointant vers ce répertoire.

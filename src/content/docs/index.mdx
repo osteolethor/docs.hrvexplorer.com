@@ -1,40 +1,62 @@
 ---
-title: Welcome to Starlight
-description: Get started building your docs site with Starlight.
-template: splash # Remove or comment out this line to display the site sidebar on this page.
+title: Documentation
+description: Guide d'utilisation de HRV Explorer — acquisition, analyse de la variabilité cardiaque, interprétation et export de rapports.
+template: splash
 hero:
-  tagline: Congrats on setting up a new Starlight project!
+  title: Documentation HRV Explorer
+  tagline: Enregistrer, analyser et interpréter la variabilité cardiaque — localement, sans cloud.
   image:
-    file: ../../assets/houston.webp
+    file: ../../assets/app-icon-hero.webp
+    alt: Icône de l'application HRV Explorer
   actions:
-    - text: Example Guide
-      link: /guides/example/
+    - text: Démarrer
+      link: /demarrage/
       icon: right-arrow
-    - text: Read the Starlight docs
-      link: https://starlight.astro.build
+    - text: Visiter hrvexplorer.com
+      link: https://hrvexplorer.com
       icon: external
       variant: minimal
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-## Next steps
+## Parcourir la documentation
 
-<CardGrid stagger>
-	<Card title="Update content" icon="pencil">
-		Edit `src/content/docs/index.mdx` to see this page change.
+<CardGrid>
+	<Card title="Acquisition" icon="heart">
+
+		Connecter une ceinture Bluetooth LE, suivre les intervalles R-R en temps réel et
+		contrôler la qualité du signal.
+
+		[Enregistrer une mesure →](/acquisition/)
+
 	</Card>
-	<Card title="Change page layout" icon="document">
-		Delete `template: splash` in `src/content/docs/index.mdx` to display a
-		sidebar on this page.
+	<Card title="Analyse" icon="list-format">
+
+		Sélectionner la fenêtre, filtrer les artefacts et calculer les métriques temporelles
+		et spectrales sur la série N-N.
+
+		[Analyser une série →](/analyse/)
+
 	</Card>
-	<Card title="Add new content" icon="add-document">
-		Add Markdown or MDX files to `src/content/docs` to create new pages.
+	<Card title="Interprétation" icon="analytics">
+
+		Situer les résultats par rapport aux normes démographiques et documenter les facteurs
+		de confusion du bilan.
+
+		[Lire les résultats →](/interpretation/)
+
 	</Card>
-	<Card title="Configure your site" icon="setting">
-		Edit your `sidebar` and other config in `astro.config.mjs`.
-	</Card>
-	<Card title="Read the docs" icon="open-book">
-		Learn more in [the Starlight Docs](https://starlight.astro.build/).
+	<Card title="Export PDF" icon="document">
+
+		Générer un rapport vectoriel prêt à archiver ou à joindre à un dossier, sans
+		stockage permanent des données d'identification.
+
+		[Exporter un rapport →](/export/)
+
 	</Card>
 </CardGrid>
+
+## Un outil local, sans abonnement
+
+HRV Explorer fonctionne entièrement sur votre ordinateur, sous macOS comme sous Windows. Aucune donnée de mesure ne transite par un serveur tiers, aucune télémétrie n'est collectée. Les calculs suivent les consensus publiés et les références utilisées sont documentées dans la section [Méthodologie](/methodologie/).
