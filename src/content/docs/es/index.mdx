@@ -1,0 +1,62 @@
+---
+title: Documentación
+description: Guía de uso de HRV Explorer — adquisición, análisis de la variabilidad de la frecuencia cardíaca, interpretación y exportación de informes.
+template: splash
+hero:
+  title: Documentación de HRV Explorer
+  tagline: Registra, analiza e interpreta la variabilidad de la frecuencia cardíaca — en local, sin nube.
+  image:
+    file: ../../../assets/app-icon-hero.webp
+    alt: Icono de la aplicación HRV Explorer
+  actions:
+    - text: Empezar
+      link: /es/demarrage/
+      icon: right-arrow
+    - text: Visitar hrvexplorer.com
+      link: https://hrvexplorer.com
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Explorar la documentación
+
+<CardGrid>
+	<Card title="Adquisición" icon="heart">
+
+		Conecta una banda pectoral Bluetooth LE, sigue los intervalos R-R en tiempo real y
+		comprueba la calidad de la señal.
+
+		[Registrar una medición →](/es/acquisition/)
+
+	</Card>
+	<Card title="Análisis" icon="list-format">
+
+		Selecciona la ventana, filtra los artefactos y calcula las métricas temporales
+		y espectrales de la serie N-N.
+
+		[Analizar una serie →](/es/analyse/)
+
+	</Card>
+	<Card title="Interpretación" icon="analytics">
+
+		Sitúa los resultados frente a las normas demográficas y documenta los factores
+		de confusión de la evaluación.
+
+		[Leer los resultados →](/es/interpretation/)
+
+	</Card>
+	<Card title="Exportación PDF" icon="document">
+
+		Genera un informe vectorial listo para archivar o adjuntar a un expediente, sin
+		almacenar de forma permanente los datos de identificación.
+
+		[Exportar un informe →](/es/export/)
+
+	</Card>
+</CardGrid>
+
+## Una herramienta local, sin suscripción
+
+HRV Explorer funciona íntegramente en tu ordenador, tanto en macOS como en Windows. Ningún dato de medición pasa por un servidor de terceros y no se recopila telemetría. Los cálculos siguen los consensos publicados y las referencias utilizadas se documentan en la sección [Metodología](/es/methodologie/).
