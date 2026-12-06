@@ -9,7 +9,7 @@ L'application est localisée en **anglais, français, espagnol et russe**. L'ang
 
 ## Choix de la langue
 
-L'application adopte automatiquement la langue préférée du système d'exploitation. Il n'existe pas de sélecteur de langue interne : pour changer la langue, modifiez celle de l'ordinateur, puis relancez l'application.
+L'application adopte automatiquement la langue préférée du système d'exploitation. Il n'existe pas de sélecteur de langue interne : pour changer la langue, modifiez celle de l'appareil, puis relancez l'application.
 
 ## Ce qui est traduit
 

@@ -12,6 +12,8 @@ Three paths lead to the same result: an external R-R file becomes an analyzable 
 - “Import an R-R file…” button in the toolbar or in the sidebar;
 - **File › Open…** menu (`⌘O` on macOS, `Ctrl+O` on Windows).
 
+On Android, importing goes through the system file picker.
+
 The picker is filtered to text files (`.txt`).
 
 ## By drag and drop

@@ -11,6 +11,7 @@ The inspector is a side pane dedicated to discovering nearby chest straps. It di
 
 - Dedicated button in the toolbar.
 - Keyboard shortcut: `⌥⌘I` on macOS (Windows equivalent according to the menu).
+- On Android, the dedicated toolbar button opens the inspector.
 - Clicking the connection status also opens the inspector when no chest strap is connected.
 
 ## Automatic opening

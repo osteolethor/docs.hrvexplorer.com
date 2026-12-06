@@ -5,11 +5,11 @@ sidebar:
   label: Installation and first measurement
 ---
 
-HRV Explorer installs locally on your computer. No measurement data and no demographic profile leaves your machine: the application does not contact any server to analyze a recording.
+HRV Explorer installs locally on your device. No measurement data and no demographic profile leaves your device: the application does not contact any server to analyze a recording.
 
 ## Recommended path
 
-1. **Check the requirements** — macOS 14 (Sonoma) or later, on Apple Silicon as well as Intel, or Windows. A Bluetooth LE chest strap (Polar H10 recommended) is required for direct acquisition.
+1. **Check the requirements** — macOS 14 (Sonoma) or later, on Apple Silicon as well as Intel, Windows 10 or later, or Android 13 or later. A Bluetooth LE chest strap (Polar H10 recommended) is required for direct acquisition.
 2. **Install and activate** — the application runs in [discovery mode](/en/reference/mode-decouverte/) before the [license](/en/reference/activation-licence/) is activated.
 3. **Connect a chest strap** — see [Connecting a chest strap](/en/acquisition/ceinture-ble/).
 4. **Take a first measurement** — five minutes at rest, lying down, to obtain an assessment comparable with the norms. See [Recording a session](/en/acquisition/enregistrement/).

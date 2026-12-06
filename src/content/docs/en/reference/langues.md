@@ -9,7 +9,7 @@ The application is localized in **English, French, Spanish and Russian**. Englis
 
 ## Choosing the language
 
-The application automatically adopts the operating system's preferred language. There is no internal language selector: to change the language, change the computer's language, then restart the application.
+The application automatically adopts the operating system's preferred language. There is no internal language selector: to change the language, change the device's language, then restart the application.
 
 ## What is translated
 

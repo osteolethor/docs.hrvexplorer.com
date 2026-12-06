@@ -12,6 +12,8 @@ Trois chemins mènent au même résultat : un fichier R-R externe devient un doc
 - Bouton « Importer un fichier R-R… » dans la barre d'outils ou dans la barre latérale ;
 - menu **Fichier › Ouvrir…** (`⌘O` sur macOS, `Ctrl+O` sur Windows).
 
+Sur Android, l'import passe par le sélecteur de fichiers du système.
+
 Le sélecteur est filtré sur les fichiers texte (`.txt`).
 
 ## Par glisser-déposer

@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-El informe es una única página A4, generada a partir de la sesión analizada. El botón «Exportar informe…» de la barra de herramientas —o `⇧⌘E` en macOS, `Ctrl+Mayús+E` en Windows— solo está activo cuando hay un informe disponible.
+El informe es una única página A4, generada a partir de la sesión analizada. El botón «Exportar informe…» de la barra de herramientas —o `⇧⌘E` en macOS, `Ctrl+Mayús+E` en Windows— solo está activo cuando hay un informe disponible. En Android, el botón de la barra de herramientas sigue siendo el punto de entrada.
 
 ## Vista previa WYSIWYG
 

@@ -15,7 +15,7 @@ Three paths lead to activation:
 2. click the “Activate my license” button in the email received;
 3. open a `hrvexplorer://activate?key=…` link.
 
-Activation registers the device and downloads a signed certificate, verified locally. The key and the certificate are stored securely on the machine.
+Activation registers the device and downloads a signed certificate, verified locally. The key and the certificate are stored securely on the device.
 
 ## Managing my devices
 

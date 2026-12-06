@@ -12,6 +12,8 @@ Tres rutas conducen al mismo resultado: un archivo R-R externo se convierte en u
 - Botón «Importar un archivo R-R…» en la barra de herramientas o en la barra lateral;
 - menú **Archivo › Abrir…** (`⌘O` en macOS, `Ctrl+O` en Windows).
 
+En Android, la importación pasa por el selector de archivos del sistema.
+
 El selector se filtra por archivos de texto (`.txt`).
 
 ## Arrastrando y soltando

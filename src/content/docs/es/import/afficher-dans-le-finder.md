@@ -10,7 +10,7 @@ El menú contextual de la barra lateral permite localizar el archivo de origen s
 ## Uso
 
 1. Haz clic derecho (o `Ctrl`-clic) sobre una línea de la lista.
-2. Elige «Mostrar en el Finder» — «Mostrar en la carpeta» en Windows.
+2. Elige «Mostrar en el Finder» — «Mostrar en la carpeta» en Windows y Android.
 
 El explorador de archivos se abre con el archivo **ya seleccionado**. La selección y el análisis en curso no cambian.
 
@@ -19,5 +19,5 @@ El explorador de archivos se abre con el archivo **ya seleccionado**. La selecci
 La entrada solo se ofrece si el documento tiene un archivo en el disco. Un documento sin ruta —una demostración integrada, por ejemplo— no muestra ningún menú contextual de revelación.
 
 :::note
-En Windows, la etiqueta nombra la carpeta en lugar del Finder, pero el comportamiento es idéntico: el archivo se revela y queda seleccionado.
+En Windows y Android, la etiqueta nombra la carpeta en lugar del Finder, pero el comportamiento es idéntico: el archivo se revela y queda seleccionado.
 :::

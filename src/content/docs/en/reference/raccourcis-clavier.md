@@ -30,3 +30,5 @@ These shortcuts only work when the list has focus — never in a text field:
 ## Menus
 
 Menu commands mirror the same actions: open, export, preferences, license management, check for updates on macOS. Button tooltips recall the associated shortcut.
+
+On Android, keyboard shortcuts do not apply: the same actions are available from the toolbar and the touch menus.

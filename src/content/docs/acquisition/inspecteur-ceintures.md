@@ -11,6 +11,7 @@ L'inspecteur est un volet latéral dédié à la découverte des ceintures à pr
 
 - Bouton dédié dans la barre d'outils.
 - Raccourci clavier : `⌥⌘I` sur macOS (équivalent Windows selon le menu).
+- Sur Android, le bouton dédié de la barre d'outils ouvre l'inspecteur.
 - Cliquer sur l'état de connexion ouvre aussi l'inspecteur lorsqu'aucune ceinture n'est connectée.
 
 ## Ouverture automatique

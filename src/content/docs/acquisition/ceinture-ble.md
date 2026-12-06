@@ -9,7 +9,7 @@ HRV Explorer utilise le profil Bluetooth standard de fréquence cardiaque (GATT 
 
 ## Ce qui se passe au lancement
 
-Si le Bluetooth de l'ordinateur est activé, la recherche démarre automatiquement. La barre d'outils indique l'état en continu :
+Si le Bluetooth de votre appareil est activé, la recherche démarre automatiquement. La barre d'outils indique l'état en continu :
 
 - **Pastille verte** : une ceinture est connectée.
 - **Pastille grise** : aucune ceinture connectée.
@@ -24,11 +24,11 @@ Si le Bluetooth de l'ordinateur est activé, la recherche démarre automatiqueme
 
 ## Se déconnecter
 
-Survolez la pastille de connexion : elle se transforme en croix. Un clic déconnecte la ceinture. Si aucune ceinture n'est connectée, le même clic ouvre l'inspecteur.
+Survolez la pastille de connexion : elle se transforme en croix. Un clic déconnecte la ceinture. Sur Android, un appui sur la pastille produit le même effet. Si aucune ceinture n'est connectée, le même geste ouvre l'inspecteur.
 
 ## Si la liaison est interrompue
 
-Une déconnexion involontaire déclenche une tentative de reconnexion automatique vers la dernière ceinture connue. Si le Bluetooth de l'ordinateur est coupé, l'application affiche un écran dédié et reprend le scan dès sa réactivation, sans redémarrage.
+Une déconnexion involontaire déclenche une tentative de reconnexion automatique vers la dernière ceinture connue. Si le Bluetooth de votre appareil est coupé, l'application affiche un écran dédié et reprend le scan dès sa réactivation, sans redémarrage.
 
 :::tip
 Une ceinture qui n'apparaît pas est presque toujours une ceinture sèche. Humidifiez les électrodes avant de relancer un scan.

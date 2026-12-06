@@ -5,11 +5,11 @@ sidebar:
   order: 2
 ---
 
-Las preferencias se abren con `⌘,` en macOS, `Ctrl+,` en Windows, o desde la barra de herramientas. Constan de cuatro pestañas.
+Las preferencias se abren con `⌘,` en macOS, `Ctrl+,` en Windows, o desde la barra de herramientas. En Android, solo desde la barra de herramientas. Constan de cuatro pestañas.
 
 ## General
 
-- **Idioma**: remite a los ajustes del sistema. La aplicación sigue el idioma del ordenador, sin selector interno.
+- **Idioma**: remite a los ajustes del sistema. La aplicación sigue el idioma del dispositivo, sin selector interno.
 - **Carpeta de grabación**: destino de los archivos `RR_*.txt`, con el botón «Elegir…» y la ruta actual a la vista.
 - **Duración de grabación predeterminada**: de 1 a 60 minutos, 5 minutos de forma predeterminada.
 - **Restablecer los valores predeterminados**: restablece todas las preferencias.

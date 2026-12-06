@@ -5,11 +5,11 @@ sidebar:
   order: 2
 ---
 
-Preferences open with `⌘,` on macOS, `Ctrl+,` on Windows, or from the toolbar. They have four tabs.
+Preferences open with `⌘,` on macOS, `Ctrl+,` on Windows, or from the toolbar. On Android, they open from the toolbar only. They have four tabs.
 
 ## General
 
-- **Language**: redirects to the system settings. The application follows the computer's language, with no internal selector.
+- **Language**: redirects to the system settings. The application follows the device's language, with no internal selector.
 - **Recording folder**: destination for `RR_*.txt` files, with a “Choose…” button and display of the current path.
 - **Default recording duration**: from 1 to 60 minutes, 5 minutes by default.
 - **Restore defaults**: resets all preferences.

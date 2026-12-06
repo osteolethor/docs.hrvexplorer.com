@@ -5,11 +5,11 @@ sidebar:
   order: 2
 ---
 
-Les préférences s'ouvrent par `⌘,` sur macOS, `Ctrl+,` sur Windows, ou depuis la barre d'outils. Elles comptent quatre onglets.
+Les préférences s'ouvrent par `⌘,` sur macOS, `Ctrl+,` sur Windows, ou depuis la barre d'outils. Sur Android, elles s'ouvrent uniquement depuis la barre d'outils. Elles comptent quatre onglets.
 
 ## Général
 
-- **Langue** : renvoi vers les réglages système. L'application suit la langue de l'ordinateur, sans sélecteur interne.
+- **Langue** : renvoi vers les réglages système. L'application suit la langue de l'appareil, sans sélecteur interne.
 - **Dossier d'enregistrement** : destination des fichiers `RR_*.txt`, avec bouton « Choisir… » et affichage du chemin courant.
 - **Durée d'enregistrement par défaut** : de 1 à 60 minutes, 5 minutes par défaut.
 - **Restaurer les valeurs par défaut** : réinitialise l'ensemble des préférences.

@@ -15,7 +15,7 @@ Hay tres formas de activar la licencia:
 2. pulsar el botón «Activar mi licencia» del correo recibido;
 3. abrir un enlace `hrvexplorer://activate?key=…`.
 
-La activación registra el dispositivo y descarga un comprobante firmado, verificado localmente. La clave y el comprobante se guardan de forma segura en el equipo.
+La activación registra el dispositivo y descarga un comprobante firmado, verificado localmente. La clave y el comprobante se guardan de forma segura en el dispositivo.
 
 ## Gestionar mis dispositivos
 

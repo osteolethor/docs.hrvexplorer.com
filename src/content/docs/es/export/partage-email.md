@@ -7,6 +7,8 @@ sidebar:
 
 Desde la hoja de exportación, «Enviar por correo» compone el PDF y abre el cliente de correo predeterminado con el documento adjunto.
 
+En Android, esta acción pasa por el selector de compartir del sistema: elige la aplicación de correo que quieras usar.
+
 ## Mensaje pre-rellenado
 
 Con un nombre indicado:

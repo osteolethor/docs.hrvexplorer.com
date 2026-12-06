@@ -26,9 +26,9 @@ The input format is a text file containing **one R-R interval in milliseconds pe
 
 - [Reloading the source file](/en/import/relecture-fichier-source/) — what is re-read at launch and what is kept.
 
-## What stays on your computer
+## What stays on your device
 
-Imported files are neither copied to a remote service nor indexed. They are read locally, and the analysis result remains attached to your machine.
+Imported files are neither copied to a remote service nor indexed. They are read locally, and the analysis result remains attached to your device.
 
 :::note
 An import never modifies the original file: artifact corrections, spectral boundaries and analysis settings live in the application, not in the text file.

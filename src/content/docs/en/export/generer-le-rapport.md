@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-The report is a single A4 page, generated from the analyzed session. The “Export report…” button in the toolbar — or `⇧⌘E` on macOS, `Ctrl+Shift+E` on Windows — is only active when a report is available.
+The report is a single A4 page, generated from the analyzed session. The “Export report…” button in the toolbar — or `⇧⌘E` on macOS, `Ctrl+Shift+E` on Windows — is only active when a report is available. On Android, the toolbar button remains the entry point.
 
 ## WYSIWYG preview
 

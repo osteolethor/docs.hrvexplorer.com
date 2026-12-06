@@ -9,7 +9,7 @@ HRV Explorer uses the standard Bluetooth heart rate profile (GATT `0x180D`): any
 
 ## What happens at launch
 
-If the computer's Bluetooth is enabled, the search starts automatically. The toolbar shows the status continuously:
+If your device's Bluetooth is enabled, the search starts automatically. The toolbar shows the status continuously:
 
 - **Green dot**: a chest strap is connected.
 - **Gray dot**: no chest strap connected.
@@ -24,11 +24,11 @@ If the computer's Bluetooth is enabled, the search starts automatically. The too
 
 ## Disconnecting
 
-Hover over the connection dot: it turns into a cross. One click disconnects the chest strap. If no chest strap is connected, the same click opens the inspector.
+Hover over the connection dot: it turns into a cross. One click disconnects the chest strap. On Android, tap the dot for the same effect. If no chest strap is connected, the same click opens the inspector.
 
 ## If the link is interrupted
 
-An unintentional disconnection triggers an automatic reconnection attempt to the last known chest strap. If the computer's Bluetooth is turned off, the application displays a dedicated screen and resumes scanning as soon as it is re-enabled, without a restart.
+An unintentional disconnection triggers an automatic reconnection attempt to the last known chest strap. If your device's Bluetooth is turned off, the application displays a dedicated screen and resumes scanning as soon as it is re-enabled, without a restart.
 
 :::tip
 A chest strap that does not appear is almost always a dry chest strap. Moisten the electrodes before starting a new scan.

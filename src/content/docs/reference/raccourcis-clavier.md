@@ -30,3 +30,5 @@ Ces raccourcis ne fonctionnent que lorsque la liste a le focus — jamais dans u
 ## Menus
 
 Les commandes de menu reprennent les mêmes actions : ouverture, export, préférences, gestion de la licence, recherche de mises à jour sur macOS. Les infobulles des boutons rappellent le raccourci associé.
+
+Sur Android, les raccourcis clavier ne s'appliquent pas : les mêmes actions passent par la barre d'outils et les menus tactiles.

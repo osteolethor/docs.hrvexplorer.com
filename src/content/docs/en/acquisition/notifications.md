@@ -16,7 +16,7 @@ A system notification confirms the end of a recording, even when the application
 
 ## Action on click
 
-Clicking the notification opens the **destination folder** in the Finder (macOS) or File Explorer (Windows). The text file itself is not opened: it is the folder that is revealed.
+Clicking the notification opens the **destination folder** in the Finder (macOS), File Explorer (Windows) or the file manager (Android). The text file itself is not opened: it is the folder that is revealed.
 
 ## Failure notifications
 
@@ -28,5 +28,5 @@ Two cases trigger an alert:
 If system notifications cannot be registered by the operating system, the application alerts take over.
 
 :::note
-If system notifications are disabled for the application in the computer settings, banners do not appear. The application's internal alerts remain visible.
+If system notifications are disabled for the application in the device settings, banners do not appear. The application's internal alerts remain visible.
 :::

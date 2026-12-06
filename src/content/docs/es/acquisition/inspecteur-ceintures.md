@@ -11,6 +11,7 @@ El inspector es un panel lateral dedicado al descubrimiento de las bandas cercan
 
 - Botón específico en la barra de herramientas.
 - Atajo de teclado: `⌥⌘I` en macOS (equivalente en Windows según el menú).
+- En Android, el botón específico de la barra de herramientas abre el inspector.
 - Hacer clic en el estado de conexión también abre el inspector cuando no hay ninguna banda conectada.
 
 ## Apertura automática

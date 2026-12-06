@@ -7,6 +7,8 @@ sidebar:
 
 From the export sheet, “Send by email” composes the PDF and then opens the default mail client with the document attached.
 
+On Android, this action goes through the system share sheet: choose the mail application to use.
+
 ## Pre-filled message
 
 With a name entered:

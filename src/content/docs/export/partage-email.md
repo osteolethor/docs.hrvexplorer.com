@@ -7,6 +7,8 @@ sidebar:
 
 Depuis la feuille d'export, « Envoyer par e-mail » compose le PDF puis ouvre le client de messagerie par défaut avec le document en pièce jointe.
 
+Sur Android, cette action passe par le sélecteur de partage du système : choisissez l'application de messagerie à utiliser.
+
 ## Message pré-rempli
 
 Avec un nom renseigné :

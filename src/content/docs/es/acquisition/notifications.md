@@ -16,7 +16,7 @@ Una notificación del sistema confirma el final de una grabación, incluso cuand
 
 ## Acción al hacer clic
 
-Hacer clic en la notificación abre la **carpeta de destino** en el Finder (macOS) o el Explorador de archivos (Windows). El archivo de texto en sí no se abre: lo que se muestra es la carpeta.
+Hacer clic en la notificación abre la **carpeta de destino** en el Finder (macOS), el Explorador de archivos (Windows) o el gestor de archivos (Android). El archivo de texto en sí no se abre: lo que se muestra es la carpeta.
 
 ## Notificaciones de fallo
 
@@ -28,5 +28,5 @@ Dos casos activan una alerta:
 Si el sistema operativo no puede registrar las notificaciones del sistema, las alertas de la aplicación toman el relevo.
 
 :::note
-Si las notificaciones del sistema están desactivadas para la aplicación en los ajustes del ordenador, los banners no aparecen. Las alertas internas de la aplicación siguen visibles.
+Si las notificaciones del sistema están desactivadas para la aplicación en los ajustes del dispositivo, los banners no aparecen. Las alertas internas de la aplicación siguen visibles.
 :::

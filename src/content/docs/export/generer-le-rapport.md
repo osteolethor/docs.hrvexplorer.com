@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Le rapport est une page A4 unique, générée depuis la session analysée. Le bouton « Exporter le rapport… » de la barre d'outils — ou `⇧⌘E` sur macOS, `Ctrl+Maj+E` sur Windows — n'est actif que lorsqu'un rapport est disponible.
+Le rapport est une page A4 unique, générée depuis la session analysée. Le bouton « Exporter le rapport… » de la barre d'outils — ou `⇧⌘E` sur macOS, `Ctrl+Maj+E` sur Windows — n'est actif que lorsqu'un rapport est disponible. Sur Android, le bouton de la barre d'outils reste le point d'entrée.
 
 ## Aperçu WYSIWYG
 

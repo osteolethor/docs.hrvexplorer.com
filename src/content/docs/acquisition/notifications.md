@@ -16,7 +16,7 @@ Une notification système confirme la fin d'un enregistrement, même lorsque l'a
 
 ## Action au clic
 
-Cliquer sur la notification ouvre le **dossier de destination** dans le Finder (macOS) ou l'Explorateur de fichiers (Windows). Le fichier texte lui-même n'est pas ouvert : c'est le dossier qui est révélé.
+Cliquer sur la notification ouvre le **dossier de destination** dans le Finder (macOS), l'Explorateur de fichiers (Windows) ou le gestionnaire de fichiers (Android). Le fichier texte lui-même n'est pas ouvert : c'est le dossier qui est révélé.
 
 ## Notifications d'échec
 
@@ -28,5 +28,5 @@ Deux cas déclenchent une alerte :
 Si les notifications système ne peuvent pas être enregistrées par le système d'exploitation, les alertes de l'application prennent le relais.
 
 :::note
-Si les notifications système sont désactivées pour l'application dans les réglages de l'ordinateur, les bannières n'apparaissent pas. Les alertes internes de l'application restent visibles.
+Si les notifications système sont désactivées pour l'application dans les réglages de l'appareil, les bannières n'apparaissent pas. Les alertes internes de l'application restent visibles.
 :::

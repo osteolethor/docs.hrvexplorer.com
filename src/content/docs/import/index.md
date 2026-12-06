@@ -26,9 +26,9 @@ Le format d'entrée est un fichier texte contenant **un intervalle R-R en millis
 
 - [Relecture du fichier source](/import/relecture-fichier-source/) — ce qui est relu au lancement et ce qui est conservé.
 
-## Ce qui reste sur votre ordinateur
+## Ce qui reste sur votre appareil
 
-Les fichiers importés ne sont ni copiés vers un service distant, ni indexés. Ils sont lus localement, et le résultat d'analyse reste attaché à votre poste.
+Les fichiers importés ne sont ni copiés vers un service distant, ni indexés. Ils sont lus localement, et le résultat d'analyse reste attaché à votre appareil.
 
 :::note
 Un import ne modifie jamais le fichier d'origine : les corrections d'artefacts, les coupures spectrales et les réglages d'analyse vivent dans l'application, pas dans le fichier texte.

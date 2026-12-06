@@ -26,9 +26,9 @@ El formato de entrada es un archivo de texto que contiene **un intervalo R-R en 
 
 - [Relectura del archivo de origen](/es/import/relecture-fichier-source/) — qué se relee al iniciar y qué se conserva.
 
-## Lo que permanece en tu ordenador
+## Lo que permanece en tu dispositivo
 
-Los archivos importados no se copian a un servicio remoto ni se indexan. Se leen localmente, y el resultado del análisis queda vinculado a tu equipo.
+Los archivos importados no se copian a un servicio remoto ni se indexan. Se leen localmente, y el resultado del análisis queda vinculado a tu dispositivo.
 
 :::note
 Una importación nunca modifica el archivo original: las correcciones de artefactos, los recortes espectrales y los ajustes de análisis residen en la aplicación, no en el archivo de texto.

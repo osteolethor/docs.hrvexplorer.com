@@ -30,3 +30,5 @@ Estos atajos solo funcionan cuando la lista tiene el foco —nunca en un campo d
 ## Menús
 
 Los comandos de menú ofrecen las mismas acciones: apertura, exportación, preferencias, gestión de la licencia y búsqueda de actualizaciones en macOS. Los textos emergentes de los botones recuerdan el atajo asociado.
+
+En Android no hay atajos de teclado: las mismas acciones están disponibles en la barra de herramientas y en los menús táctiles.

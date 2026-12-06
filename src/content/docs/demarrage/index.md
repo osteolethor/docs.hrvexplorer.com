@@ -5,11 +5,11 @@ sidebar:
   label: Installation et première mesure
 ---
 
-HRV Explorer s'installe localement sur votre ordinateur. Aucune donnée de mesure, aucun profil démographique ne quitte votre machine : l'application ne contacte aucun serveur pour analyser un enregistrement.
+HRV Explorer s'installe localement sur votre appareil. Aucune donnée de mesure, aucun profil démographique ne quitte votre appareil : l'application ne contacte aucun serveur pour analyser un enregistrement.
 
 ## Parcours recommandé
 
-1. **Vérifier les prérequis** — macOS 14 (Sonoma) ou ultérieur sur Apple Silicon comme sur Intel, ou Windows. Une ceinture cardio Bluetooth LE (Polar H10 recommandée) est nécessaire pour l'acquisition directe.
+1. **Vérifier les prérequis** — macOS 14 (Sonoma) ou ultérieur sur Apple Silicon comme sur Intel, Windows 10 ou ultérieur, ou Android 13 ou ultérieur. Une ceinture cardio Bluetooth LE (Polar H10 recommandée) est nécessaire pour l'acquisition directe.
 2. **Installer et activer** — l'application fonctionne en [mode découverte](/reference/mode-decouverte/) avant activation de la [licence](/reference/activation-licence/).
 3. **Connecter une ceinture** — voir [Connecter une ceinture](/acquisition/ceinture-ble/).
 4. **Effectuer une première mesure** — cinq minutes au repos, en position allongée, pour obtenir un bilan comparable aux normes. Voir [Enregistrer une session](/acquisition/enregistrement/).

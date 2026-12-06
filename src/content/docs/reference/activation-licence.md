@@ -15,7 +15,7 @@ Trois chemins mènent à l'activation :
 2. cliquer sur le bouton « Activer ma licence » de l'e-mail reçu ;
 3. ouvrir un lien `hrvexplorer://activate?key=…`.
 
-L'activation enregistre l'appareil et télécharge un justificatif signé, vérifié localement. La clé et le justificatif sont conservés de façon sécurisée sur la machine.
+L'activation enregistre l'appareil et télécharge un justificatif signé, vérifié localement. La clé et le justificatif sont conservés de façon sécurisée sur l'appareil.
 
 ## Gérer mes appareils
 

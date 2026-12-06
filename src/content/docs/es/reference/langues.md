@@ -9,7 +9,7 @@ La aplicación está localizada en **inglés, francés, español y ruso**. El in
 
 ## Elección del idioma
 
-La aplicación adopta automáticamente el idioma preferido del sistema operativo. No existe ningún selector de idioma interno: para cambiar el idioma, modifica el del ordenador y vuelve a iniciar la aplicación.
+La aplicación adopta automáticamente el idioma preferido del sistema operativo. No existe ningún selector de idioma interno: para cambiar el idioma, modifica el del dispositivo y vuelve a iniciar la aplicación.
 
 ## Qué está traducido
 
